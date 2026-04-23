@@ -1,3 +1,134 @@
 {
-
+  "863E8D55-E060-461F-ACFD-321A24E2E4D4" : {
+    "objectMetadataList" : [
+      [
+        "863E8D55-E060-461F-ACFD-321A24E2E4D4",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "863E8D55-E060-461F-ACFD-321A24E2E4D4",
+        "Root",
+        "saltito",
+        "Track"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "863E8D55-E060-461F-ACFD-321A24E2E4D4",
+        "Root",
+        "saltito"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "863E8D55-E060-461F-ACFD-321A24E2E4D4",
+        "Root",
+        "anim1",
+        "Track"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "863E8D55-E060-461F-ACFD-321A24E2E4D4",
+        "Root",
+        "anim1"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "B49F5140-D3AE-432A-B374-05016583C1BE" : {
+    "objectMetadataList" : [
+      [
+        "B49F5140-D3AE-432A-B374-05016583C1BE",
+        "Root",
+        "rotacion_infinita"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "B49F5140-D3AE-432A-B374-05016583C1BE",
+        "Root",
+        "anim1"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "B49F5140-D3AE-432A-B374-05016583C1BE",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "B49F5140-D3AE-432A-B374-05016583C1BE",
+        "Root",
+        "anim1",
+        "Track"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "B49F5140-D3AE-432A-B374-05016583C1BE",
+        "Root",
+        "rotacion_infinita",
+        "Track"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "C13C62BA-6916-4DA3-A831-111A34CFA7DF" : {
+    "objectMetadataList" : [
+      [
+        "C13C62BA-6916-4DA3-A831-111A34CFA7DF",
+        "Root",
+        "anim1",
+        "Track"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "C13C62BA-6916-4DA3-A831-111A34CFA7DF",
+        "Root",
+        "Timeline",
+        "Track"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "C13C62BA-6916-4DA3-A831-111A34CFA7DF",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  }
 }

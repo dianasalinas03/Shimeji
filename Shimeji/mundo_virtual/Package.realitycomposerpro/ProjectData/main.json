@@ -1,9 +1,14 @@
 {
   "pathsToIds" : {
-    "\/mundo_virtual\/Sources\/mundo_virtual\/mundo_virtual.rkassets\/Scene.usda" : "BB5A3F3F-8D0B-4736-BA83-50B3A1513358"
+    "\/mundo_virtual\/Sources\/mundo_virtual\/mundo_virtual.rkassets\/Scene.usda" : "BB5A3F3F-8D0B-4736-BA83-50B3A1513358",
+    "mundo_virtual\/Sources\/mundo_virtual\/mundo_virtual.rkassets\/Scene.usda" : "C13C62BA-6916-4DA3-A831-111A34CFA7DF",
+    "mundo_virtual\/Sources\/mundo_virtual\/mundo_virtual.rkassets\/planetario\/scene.usda" : "863E8D55-E060-461F-ACFD-321A24E2E4D4",
+    "mundo_virtual\/Sources\/mundo_virtual\/mundo_virtual.rkassets\/scene.usda" : "B49F5140-D3AE-432A-B374-05016583C1BE"
   },
   "projectID" : -4695274948238960623,
   "uuidToIntID" : {
-
+    "863E8D55-E060-461F-ACFD-321A24E2E4D4" : 3918584709311219977,
+    "B49F5140-D3AE-432A-B374-05016583C1BE" : 3373522557753788194,
+    "C13C62BA-6916-4DA3-A831-111A34CFA7DF" : 2910862844817443818
   }
 }

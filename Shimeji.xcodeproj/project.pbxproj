@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8464823A2F8D2C520034CDBF /* mundo_virtual in Frameworks */ = {isa = PBXBuildFile; productRef = 846482392F8D2C520034CDBF /* mundo_virtual */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		846482252F8D24860034CDBF /* Shimeji.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shimeji.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		846482372F8D2BE60034CDBF /* Exceptions for "Shimeji" folder in "Shimeji" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				mundo_virtual,
+			);
+			target = 846482242F8D24860034CDBF /* Shimeji */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		846482272F8D24860034CDBF /* Shimeji */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				846482372F8D2BE60034CDBF /* Exceptions for "Shimeji" folder in "Shimeji" target */,
+			);
 			path = Shimeji;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8464823A2F8D2C520034CDBF /* mundo_virtual in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +83,7 @@
 			);
 			name = Shimeji;
 			packageProductDependencies = (
+				846482392F8D2C520034CDBF /* mundo_virtual */,
 			);
 			productName = Shimeji;
 			productReference = 846482252F8D24860034CDBF /* Shimeji.app */;
@@ -94,6 +113,9 @@
 			);
 			mainGroup = 8464821C2F8D24860034CDBF;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				846482382F8D2C520034CDBF /* XCLocalSwiftPackageReference "Shimeji/mundo_virtual" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 846482262F8D24860034CDBF /* Products */;
 			projectDirPath = "";
@@ -258,6 +280,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -289,6 +312,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -328,6 +352,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		846482382F8D2C520034CDBF /* XCLocalSwiftPackageReference "Shimeji/mundo_virtual" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Shimeji/mundo_virtual;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		846482392F8D2C520034CDBF /* mundo_virtual */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = mundo_virtual;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8464821D2F8D24860034CDBF /* Project object */;
 }
